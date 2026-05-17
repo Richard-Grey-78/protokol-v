@@ -1,0 +1,25 @@
+{
+  "mode": "production",
+  "windows": {
+    "ruleGroup": "ProtokolV",
+    "blockAllOutboundRuleName": "ProtokolV Block All Outbound",
+    "blockAllInboundRuleName": "ProtokolV Block All Inbound",
+    "allowRulePrefix": "ProtokolV Allow",
+    "dnsRulePrefix": "ProtokolV DNS",
+    "allowLoopback": true,
+    "allowLocalSubnet": false,
+    "enforceInboundBlock": true,
+    "allowedTcpPorts": [443, 7443],
+    "allowedUdpPorts": [53],
+    "allowedIps": []
+  },
+  "linux": {
+    "outputChainName": "PROTOKOL_V_OUTPUT",
+    "useIp6tables": true,
+    "allowLoopback": true,
+    "allowEstablishedConnections": true,
+    "allowedTcpPorts": [443, 7443],
+    "allowedUdpPorts": [53],
+    "allowedIps": []
+  }
+}

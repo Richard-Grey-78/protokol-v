@@ -1,0 +1,25 @@
+{
+  "bundleId": "protokolv-singbox-v1",
+  "generatedAt": "2026-03-16T00:00:00.000Z",
+  "transport": {
+    "type": "sing-box",
+    "localSocksHost": "127.0.0.1",
+    "localSocksPort": 1080,
+    "startupTimeoutMs": 12000,
+    "config": {
+      "log": {
+        "level": "info"
+      },
+      "outbounds": [
+        {
+          "type": "direct",
+          "tag": "direct"
+        }
+      ],
+      "route": {
+        "final": "direct",
+        "auto_detect_interface": true
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  order forward_proxy before file_server
+}
+
+:443, your-naive-domain.example.com {
+  tls admin@your-naive-domain.example.com
+
+  forward_proxy {
+    basic_auth replace-me-user replace-me-password
+    hide_ip
+    hide_via
+    probe_resistance
+  }
+
+  file_server {
+    root /var/www/html
+  }
+}

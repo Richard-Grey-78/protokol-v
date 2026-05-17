@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "interfaceAlias": "ProtokolVTunnel",
+  "interfaceAddress": "10.88.0.2",
+  "interfacePrefixLength": 24,
+  "interfaceMtu": 1420,
+  "socksHost": "127.0.0.1",
+  "socksPort": 1080,
+  "routeAllTraffic": true,
+  "ipv4DefaultRoutes": ["0.0.0.0/1", "128.0.0.0/1"],
+  "dnsServers": ["1.1.1.1", "1.0.0.1"],
+  "tun2socksPath": "runtime\\\\bin\\\\tun2socks.exe",
+  "wintunDllPath": "runtime\\\\bin\\\\wintun.dll",
+  "wintunHelperPath": "scripts\\\\wintun-helper.ps1",
+  "createAdapterIfMissing": true,
+  "adapterMode": "helper"
+}

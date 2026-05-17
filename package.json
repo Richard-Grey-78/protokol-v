@@ -1,0 +1,36 @@
+{
+  "name": "privacy-networking-skeleton",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Privacy-focused networking stack skeleton with safe placeholders",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "demo": "node dist/demo.js",
+    "cli": "node dist/cli.js",
+    "app:windows": "npm run build && node dist/windowsApp.js",
+    "server": "node dist/server.js",
+    "provision": "npm run build && node dist/tools/provisioningCli.js",
+    "bootstrap:setup": "npm run build && node dist/tools/bootstrapSetup.js",
+    "configure:naive-client": "powershell -ExecutionPolicy Bypass -File .\\scripts\\configure_naive_client.ps1",
+    "preflight:naive": "powershell -ExecutionPolicy Bypass -File .\\scripts\\preflight_naive_client.ps1",
+    "setup:client": "powershell -ExecutionPolicy Bypass -File .\\scripts\\setup_client.ps1",
+    "preflight:windows": "powershell -ExecutionPolicy Bypass -File .\\scripts\\preflight_windows_full_tunnel.ps1",
+    "install:windows-full-tunnel": "powershell -ExecutionPolicy Bypass -File .\\scripts\\install_windows_full_tunnel.ps1",
+    "test": "npm run build && node --test dist/**/*.test.js",
+    "test:e2e": "npm run build && node dist/lab/e2eTestRunner.js",
+    "prod-check": "powershell -ExecutionPolicy Bypass -File .\\scripts\\run_production.ps1 -Iterations 200 -DelaySeconds 5 -SkipBuild",
+    "prod-check:quick": "powershell -ExecutionPolicy Bypass -File .\\scripts\\run_production.ps1 -Iterations 30 -DelaySeconds 3 -SkipBuild"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^24.5.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@types/ws": "^8.18.1",
+    "inquirer": "^9.3.8",
+    "ws": "^8.19.0"
+  }
+}
